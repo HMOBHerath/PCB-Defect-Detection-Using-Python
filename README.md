@@ -301,7 +301,7 @@ If DeepPCB or another third-party dataset is used, retain the original dataset a
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Oshan Bhawantha**
 
 Electrical and Electronic Engineering Undergraduate
 
