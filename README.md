@@ -242,6 +242,16 @@ This score is labelled `Accuracy` in the current implementation. It is not conve
 
 The program generates visual outputs for both thresholding methods.
 
+## 🖼️ Visual Results
+
+### Fixed Threshold Detection
+
+![Fixed Threshold Detection](outputs/06_fixed_detection.jpg)
+
+### Otsu Threshold Detection
+
+![Otsu Threshold Detection](outputs/09_otsu_detection.jpg)
+
 | Output | Purpose |
 |---|---|
 | Difference Image | Highlights differences between the reference and test images |
